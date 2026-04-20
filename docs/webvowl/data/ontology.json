@@ -1,0 +1,977 @@
+{
+  "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
+  "header" : {
+    "languages" : [ "undefined" ],
+    "baseIris" : [ "http://www.w3.org/2000/01/rdf-schema", "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology", "http://www.w3.org/2001/XMLSchema" ],
+    "title" : {
+      "undefined" : "MedRiskOntology"
+    },
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "author" : [ "Albert Alonso Benitez" ],
+    "description" : {
+      "undefined" : "Ontology for MedRiskOntology"
+    },
+    "labels" : {
+      "undefined" : "MedRiskOntology"
+    },
+    "comments" : {
+      "undefined" : "MedRiskOntology is a semantic ontology designed to model the European catalogue of high-risk medical devices and in vitre diagnostic devices classified acording to the European regulations MDR (EU 2017/45) and MDR (EU 2017/46)."
+    },
+    "other" : {
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "Albert Alonso Benitez",
+        "type" : "label"
+      } ],
+      "title" : [ {
+        "identifier" : "title",
+        "language" : "undefined",
+        "value" : "MedRiskOntology",
+        "type" : "label"
+      } ]
+    }
+  },
+  "namespace" : [ ],
+  "class" : [ {
+    "id" : "0",
+    "type" : "owl:Class"
+  }, {
+    "id" : "2",
+    "type" : "owl:Class"
+  }, {
+    "id" : "4",
+    "type" : "owl:Class"
+  }, {
+    "id" : "7",
+    "type" : "owl:Class"
+  }, {
+    "id" : "11",
+    "type" : "owl:Class"
+  }, {
+    "id" : "12",
+    "type" : "owl:Class"
+  }, {
+    "id" : "13",
+    "type" : "owl:Class"
+  }, {
+    "id" : "15",
+    "type" : "owl:Class"
+  }, {
+    "id" : "17",
+    "type" : "owl:Class"
+  }, {
+    "id" : "18",
+    "type" : "owl:Class"
+  }, {
+    "id" : "5",
+    "type" : "owl:Class"
+  }, {
+    "id" : "33",
+    "type" : "owl:Class"
+  }, {
+    "id" : "10",
+    "type" : "owl:Class"
+  }, {
+    "id" : "29",
+    "type" : "owl:Class"
+  }, {
+    "id" : "44",
+    "type" : "owl:Class"
+  }, {
+    "id" : "34",
+    "type" : "owl:Class"
+  }, {
+    "id" : "54",
+    "type" : "owl:Class"
+  }, {
+    "id" : "32",
+    "type" : "owl:Class"
+  }, {
+    "id" : "57",
+    "type" : "owl:Class"
+  }, {
+    "id" : "58",
+    "type" : "owl:Class"
+  }, {
+    "id" : "36",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "53",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "38",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "3",
+    "type" : "owl:Class"
+  }, {
+    "id" : "20",
+    "type" : "owl:Class"
+  }, {
+    "id" : "56",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "8",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "61",
+    "type" : "owl:Class"
+  }, {
+    "id" : "50",
+    "type" : "owl:Class"
+  }, {
+    "id" : "23",
+    "type" : "owl:Class"
+  }, {
+    "id" : "26",
+    "type" : "owl:Class"
+  }, {
+    "id" : "31",
+    "type" : "owl:Class"
+  }, {
+    "id" : "1",
+    "type" : "owl:Class"
+  } ],
+  "classAttribute" : [ {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Recall",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Recall",
+      "undefined" : "Recall"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#FSCA-002",
+      "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+      "comment" : {
+        "undefined" : "Voluntary recall of affected Micra AV lots due to premature battery depletion. Replacement units provided. 97% of affected devices successfully replaced."
+      },
+      "labels" : {
+        "IRI-based" : "FSCA-002",
+        "undefined" : "Fsca 002"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "A type of CorrectiveAction involving the withdrawal or removal of a medical device from the market or service due to identified safety risks or regulatory non-compliance."
+    },
+    "id" : "0",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#MaterialRisk",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "MaterialRisk",
+      "undefined" : "Material Risk"
+    },
+    "comment" : {
+      "undefined" : "A subclass of Risk associated with the physical or chemical properties of materials used in a medical device that may cause adverse reactions or compromise safety."
+    },
+    "id" : "2",
+    "superClasses" : [ "3" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SelfTestDevice",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SelfTestDevice",
+      "undefined" : "Self Test Device"
+    },
+    "comment" : {
+      "undefined" : "A subclass of InVitroDiagnosticDevice intended for use by lay persons to perform diagnostic tests on themselves outside of a professional laboratory environment."
+    },
+    "id" : "4",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Manufacturer",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Manufacturer",
+      "undefined" : "Manufacturer"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#MAN-001",
+      "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+      "comment" : {
+        "undefined" : "regulatory@medtronic.com"
+      },
+      "labels" : {
+        "IRI-based" : "MAN-001",
+        "undefined" : "Manufacturer 001"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "An organization or legal entity responsible for the design, production, packaging, and labeling of a medical device before it is placed on the market under its own name or trademark, in accordance with applicable regulatory requirements under MDR (EU 2017/745) and IVDR (EU 2017/746)."
+    },
+    "id" : "7"
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#CybersecurityRisk",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CybersecurityRisk",
+      "undefined" : "Cybersecurity Risk"
+    },
+    "comment" : {
+      "undefined" : "A subclass of Risk involving threats, vulnerabilities, or attacks affecting the digital security of a medical device, potentially impacting its integrity, availability, or safety."
+    },
+    "id" : "11",
+    "superClasses" : [ "3" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RadiationRisk",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RadiationRisk",
+      "undefined" : "Radiation Risk"
+    },
+    "comment" : {
+      "undefined" : "A subclass of Risk related to exposure to harmful levels of radiation emitted or used by a medical device."
+    },
+    "id" : "12",
+    "superClasses" : [ "3" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InSituCorrection",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InSituCorrection",
+      "undefined" : "In Situ Correction"
+    },
+    "comment" : {
+      "undefined" : "A type of CorrectiveAction where a modification, repair, or update is performed directly on a medical device at its location of use without removing it from service, to resolve a safety or performance issue."
+    },
+    "id" : "13",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InVitroDiagnosticDevice",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InVitroDiagnosticDevice",
+      "undefined" : "In Vitro Diagnostic Device"
+    },
+    "comment" : {
+      "undefined" : "A subclass of Device intended for in vitro examination of human body specimens, such as blood or tissue samples, to provide diagnostic, monitoring, or compatibility information."
+    },
+    "id" : "15",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#NearMissIncident",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "NearMissIncident",
+      "undefined" : "Near Miss Incident"
+    },
+    "comment" : {
+      "undefined" : "A subclass of Incident representing an event that could have resulted in harm to a patient, user, or other person but did not due to timely intervention, mitigation measures, or chance."
+    },
+    "id" : "17",
+    "superClasses" : [ "10" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ContaminationRisk",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ContaminationRisk",
+      "undefined" : "Contamination Risk"
+    },
+    "comment" : {
+      "undefined" : "A subclass of Risk related to the presence or introduction of biological or chemical contaminants through the use or handling of a medical device."
+    },
+    "id" : "18",
+    "superClasses" : [ "3" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Device",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Device",
+      "undefined" : "Device"
+    },
+    "subClasses" : [ "31", "4", "32", "33", "34", "15", "26" ],
+    "comment" : {
+      "undefined" : "A medical device or in vitro diagnostic device intended for medical purposes such as diagnosis, prevention, monitoring, treatment, or alleviation of disease, regulated under the European MDR (EU 2017/745) or IVDR (EU 2017/746)."
+    },
+    "id" : "5"
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ActiveImplant",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ActiveImplant",
+      "undefined" : "Active Implant"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DEV-002",
+      "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+      "comment" : {
+        "undefined" : "Leadless cardiac pacemaker for atrioventricular synchrony"
+      },
+      "labels" : {
+        "IRI-based" : "DEV-002",
+        "undefined" : "Device 002"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "A subclass of Device representing an implantable medical device that operates using a source of energy other than the human body or gravity, typically for therapeutic or diagnostic purposes."
+    },
+    "id" : "33",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Incident",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Incident",
+      "undefined" : "Incident"
+    },
+    "subClasses" : [ "17", "29" ],
+    "comment" : {
+      "undefined" : "An event or malfunction associated with a medical device that has led, or could potentially lead, to harm or a serious deterioration in the health or safety of a patient, user, or other person, and that may require investigation or corrective action."
+    },
+    "id" : "10"
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SeriousIncident",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SeriousIncident",
+      "undefined" : "Serious Incident"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#INC-002",
+      "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+      "comment" : {
+        "undefined" : "Micra AV pacemaker reached elective replacement indicator 14 months earlier than expected longevity specification."
+      },
+      "labels" : {
+        "IRI-based" : "INC-002",
+        "undefined" : "Incident 002"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#INC-001",
+      "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+      "comment" : {
+        "undefined" : "Patient implanted with HeartMate 3 LVAD developed ischemic stroke 6 months post-implant. Device thrombus confirmed by echocardiography."
+      },
+      "labels" : {
+        "IRI-based" : "INC-001",
+        "undefined" : "Incident 001"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "A subclass of Incident involving a medical device event or malfunction that has caused or could have caused serious deterioration in the health or safety of a patient, user, or other person, and typically requires regulatory reporting and further investigation."
+    },
+    "id" : "29",
+    "superClasses" : [ "10" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SoftwareRisk",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SoftwareRisk",
+      "undefined" : "Software Risk"
+    },
+    "comment" : {
+      "undefined" : "A subclass of Risk associated with failures, bugs, or vulnerabilities in medical device software that may compromise safety or performance."
+    },
+    "id" : "44",
+    "superClasses" : [ "3" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ImplantableActiveDevice",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ImplantableActiveDevice",
+      "undefined" : "Implantable Active Device"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DEV-001",
+      "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+      "comment" : {
+        "undefined" : "Ventricular assist device for end-stage heart failure"
+      },
+      "labels" : {
+        "IRI-based" : "DEV-001",
+        "undefined" : "Device 001"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "A subclass of Device representing an active implantable medical device intended to be introduced into the human body and remain there, relying on an external or internal energy source to perform its function."
+    },
+    "id" : "34",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#MalfunctionRisk",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "MalfunctionRisk",
+      "undefined" : "Malfunction Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RSK-009",
+      "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+      "comment" : {
+        "undefined" : "Battery end-of-life earlier than specified, risking therapy interruption"
+      },
+      "labels" : {
+        "IRI-based" : "RSK-009",
+        "undefined" : "Risk 009"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "A subclass of Risk related to the possibility that a medical device may fail to perform its intended function correctly, leading to reduced performance or potential harm."
+    },
+    "id" : "54",
+    "superClasses" : [ "3" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ActiveDevice",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ActiveDevice",
+      "undefined" : "Active Device"
+    },
+    "comment" : {
+      "undefined" : "A subclass of Device that depends on an external energy source such as electricity or battery power to perform its intended function."
+    },
+    "id" : "32",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InfectionRisk",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InfectionRisk",
+      "undefined" : "Infection Risk"
+    },
+    "comment" : {
+      "undefined" : "A subclass of Risk related to the potential transmission or development of infections due to the use, contamination, or improper handling of a medical device."
+    },
+    "id" : "57",
+    "superClasses" : [ "3" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DiagnosticRisk",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DiagnosticRisk",
+      "undefined" : "Diagnostic Risk"
+    },
+    "comment" : {
+      "undefined" : "A subclass of Risk associated with incorrect or misleading diagnostic results produced by a medical device, potentially affecting clinical decisions and patient outcomes."
+    },
+    "id" : "58",
+    "superClasses" : [ "3" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "36",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "53",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "38",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Risk",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Risk",
+      "undefined" : "Risk"
+    },
+    "subClasses" : [ "2", "54", "57", "61", "58", "18", "11", "50", "12", "44" ],
+    "comment" : {
+      "undefined" : "A potential source of harm associated with the use of a medical device, including any condition, event, or characteristic that may lead to injury, illness, incorrect diagnosis, or damage to health of a patient, user, or other person."
+    },
+    "id" : "3"
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#UserNotice",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "UserNotice",
+      "undefined" : "User Notice"
+    },
+    "comment" : {
+      "undefined" : "A type of CorrectiveAction consisting of an informational communication provided to users with instructions, updates, or recommendations to ensure the safe and proper use of a medical device."
+    },
+    "id" : "20",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "56",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "8",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InterferenceRisk",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InterferenceRisk",
+      "undefined" : "Interference Risk"
+    },
+    "comment" : {
+      "undefined" : "A subclass of Risk involving electromagnetic or functional interference that may affect the safe operation of a medical device or other connected systems."
+    },
+    "id" : "61",
+    "superClasses" : [ "3" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InjuryRisk",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InjuryRisk",
+      "undefined" : "Injury Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RSK-003",
+      "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+      "comment" : {
+        "undefined" : "Thrombus formation on device surface causing embolic events"
+      },
+      "labels" : {
+        "IRI-based" : "RSK-003",
+        "undefined" : "Risk 003"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "A subclass of Risk associated with the possibility of physical harm or injury to a patient, user, or other person resulting from the use or malfunction of a medical device."
+    },
+    "id" : "50",
+    "superClasses" : [ "3" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SafetyAlert",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SafetyAlert",
+      "undefined" : "Safety Alert"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#FSCA-001",
+      "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+      "comment" : {
+        "undefined" : "Safety alert issued to all implanting centres regarding anticoagulation protocol update for HeartMate 3 to reduce device thrombosis risk. INR target range revised to 2.0–3.0."
+      },
+      "labels" : {
+        "IRI-based" : "FSCA-001",
+        "undefined" : "Fsca 001"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "A type of CorrectiveAction consisting of a communication issued to inform users about a potential safety issue related to a medical device, aiming to mitigate risk through awareness and precautionary measures."
+    },
+    "id" : "23",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SingleUseDevice",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SingleUseDevice",
+      "undefined" : "Single Use Device"
+    },
+    "comment" : {
+      "undefined" : "A subclass of Device intended to be used on a single patient during a single procedure and not intended to be reused or reprocessed."
+    },
+    "id" : "26",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ImplantableDevice",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ImplantableDevice",
+      "undefined" : "Implantable Device"
+    },
+    "comment" : {
+      "undefined" : "A subclass of Device intended to be partially or totally introduced into the human body and to remain in place after a procedure for a prolonged period."
+    },
+    "id" : "31",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#CorrectiveAction",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CorrectiveAction",
+      "undefined" : "Corrective Action"
+    },
+    "subClasses" : [ "0", "20", "13", "23" ],
+    "comment" : {
+      "undefined" : "An action taken to eliminate, reduce, or mitigate a risk or non-conformity associated with a medical device, typically triggered by incidents, safety issues, or regulatory requirements, with the purpose of ensuring patient safety and compliance with applicable regulations."
+    },
+    "id" : "1"
+  } ],
+  "property" : [ {
+    "id" : "6",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "9",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "14",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "16",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "19",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "21",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "22",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "24",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "25",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "27",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "28",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "30",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "35",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "37",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "39",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "40",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "41",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "42",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "43",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "45",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "46",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "47",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "48",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "49",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "51",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "52",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "55",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "59",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "60",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "62",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "63",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "64",
+    "type" : "rdfs:SubClassOf"
+  } ],
+  "propertyAttribute" : [ {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Name",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "range" : "8",
+    "label" : {
+      "IRI-based" : "Name",
+      "undefined" : "Name"
+    },
+    "cardinality" : "1",
+    "domain" : "7",
+    "comment" : {
+      "undefined" : "Property that indicates Manufacturer Name"
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "6"
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasIncident",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "range" : "10",
+    "label" : {
+      "IRI-based" : "hasIncident",
+      "undefined" : "Has Incident"
+    },
+    "domain" : "1",
+    "comment" : {
+      "undefined" : "Relationship between CorrectiveAction and Incident"
+    },
+    "attributes" : [ "object" ],
+    "id" : "9"
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasRisk",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "range" : "3",
+    "label" : {
+      "IRI-based" : "hasRisk",
+      "undefined" : "Has Risk"
+    },
+    "domain" : "10",
+    "comment" : {
+      "undefined" : "Relationship between Incident and Risk"
+    },
+    "attributes" : [ "object" ],
+    "id" : "14"
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasManufacturer",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "range" : "7",
+    "label" : {
+      "IRI-based" : "hasManufacturer",
+      "undefined" : "Has Manufacturer"
+    },
+    "domain" : "5",
+    "comment" : {
+      "undefined" : "Relationship between Device and Manufacturer"
+    },
+    "attributes" : [ "object" ],
+    "id" : "16"
+  }, {
+    "range" : "1",
+    "domain" : "20",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "19"
+  }, {
+    "range" : "1",
+    "domain" : "0",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "21"
+  }, {
+    "range" : "1",
+    "domain" : "23",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "22"
+  }, {
+    "range" : "1",
+    "domain" : "13",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "24"
+  }, {
+    "range" : "5",
+    "domain" : "26",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "25"
+  }, {
+    "range" : "5",
+    "domain" : "15",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "27"
+  }, {
+    "range" : "10",
+    "domain" : "29",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "28"
+  }, {
+    "range" : "10",
+    "domain" : "17",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "30"
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Outcome",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "range" : "36",
+    "label" : {
+      "IRI-based" : "Outcome",
+      "undefined" : "Outcome"
+    },
+    "cardinality" : "1",
+    "domain" : "10",
+    "comment" : {
+      "undefined" : "Property that indicates Incident Outcome"
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "35"
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Scope",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "range" : "38",
+    "label" : {
+      "IRI-based" : "Scope",
+      "undefined" : "Scope"
+    },
+    "cardinality" : "1",
+    "domain" : "1",
+    "comment" : {
+      "undefined" : "Property that indicates Corrective Action's Scope."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "37"
+  }, {
+    "range" : "5",
+    "domain" : "33",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "39"
+  }, {
+    "range" : "5",
+    "domain" : "32",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "40"
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasDevice",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "range" : "5",
+    "label" : {
+      "IRI-based" : "hasDevice",
+      "undefined" : "Has Device"
+    },
+    "domain" : "10",
+    "comment" : {
+      "undefined" : "Relationship between Incident and Device"
+    },
+    "attributes" : [ "object" ],
+    "id" : "41"
+  }, {
+    "range" : "5",
+    "domain" : "34",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "42"
+  }, {
+    "range" : "3",
+    "domain" : "44",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "43"
+  }, {
+    "range" : "3",
+    "domain" : "12",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "45"
+  }, {
+    "range" : "5",
+    "domain" : "4",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "46"
+  }, {
+    "range" : "5",
+    "domain" : "31",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "47"
+  }, {
+    "range" : "3",
+    "domain" : "18",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "48"
+  }, {
+    "range" : "3",
+    "domain" : "50",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "49"
+  }, {
+    "range" : "3",
+    "domain" : "11",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "51"
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RiskName",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "range" : "53",
+    "label" : {
+      "IRI-based" : "RiskName",
+      "undefined" : "RiskName"
+    },
+    "cardinality" : "1",
+    "domain" : "3",
+    "comment" : {
+      "undefined" : "Property that indicates Risk Name"
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "52"
+  }, {
+    "iri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DeviceName",
+    "baseIri" : "http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology",
+    "range" : "56",
+    "label" : {
+      "IRI-based" : "DeviceName",
+      "undefined" : "Device Name"
+    },
+    "cardinality" : "1",
+    "domain" : "5",
+    "comment" : {
+      "undefined" : "Property that indicates Device Name."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "55"
+  }, {
+    "range" : "3",
+    "domain" : "2",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "59"
+  }, {
+    "range" : "3",
+    "domain" : "54",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "60"
+  }, {
+    "range" : "3",
+    "domain" : "57",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "62"
+  }, {
+    "range" : "3",
+    "domain" : "61",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "63"
+  }, {
+    "range" : "3",
+    "domain" : "58",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "64"
+  } ]
+}

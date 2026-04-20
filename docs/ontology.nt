@@ -1,0 +1,403 @@
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology> <http://purl.org/dc/terms/creator> "Albert Alonso Benitez" .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology> <http://purl.org/dc/terms/description> "Ontology for MedRiskOntology" .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology> <http://purl.org/dc/terms/title> "MedRiskOntology" .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology> <http://www.w3.org/2000/01/rdf-schema#comment> "MedRiskOntology is a semantic ontology designed to model the European catalogue of high-risk medical devices and in vitre diagnostic devices classified acording to the European regulations MDR (EU 2017/45) and MDR (EU 2017/46)." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology> <http://www.w3.org/2000/01/rdf-schema#label> "MedRiskOntology" .
+# 
+# 
+# #################################################################
+# #
+# #    Annotation properties
+# #
+# #################################################################
+# 
+# 
+# http://purl.org/dc/terms/creator
+<http://purl.org/dc/terms/creator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/description
+<http://purl.org/dc/terms/description> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/title
+<http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Object Properties
+# #
+# #################################################################
+# 
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasDevice
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasDevice> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Incident> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasDevice> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Device> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "Relationship between Incident and Device" .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Has Device" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasIncident
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasIncident> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#CorrectiveAction> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasIncident> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Incident> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasIncident> <http://www.w3.org/2000/01/rdf-schema#comment> "Relationship between CorrectiveAction and Incident" .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasIncident> <http://www.w3.org/2000/01/rdf-schema#label> "Has Incident" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasManufacturer
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasManufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Device> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Manufacturer> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#comment> "Relationship between Device and Manufacturer" .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#label> "Has Manufacturer" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasRisk
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasRisk> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Incident> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasRisk> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Risk> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Relationship between Incident and Risk" .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Has Risk" .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Data properties
+# #
+# #################################################################
+# 
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DeviceName
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DeviceName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DeviceName> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Device> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DeviceName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DeviceName> <http://www.w3.org/2000/01/rdf-schema#comment> "Property that indicates Device Name." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DeviceName> <http://www.w3.org/2000/01/rdf-schema#label> "Device Name" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Name
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Name> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Manufacturer> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Name> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Name> <http://www.w3.org/2000/01/rdf-schema#comment> "Property that indicates Manufacturer Name" .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Name> <http://www.w3.org/2000/01/rdf-schema#label> "Name" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Outcome
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Outcome> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Outcome> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Incident> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Outcome> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Outcome> <http://www.w3.org/2000/01/rdf-schema#comment> "Property that indicates Incident Outcome" .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Outcome> <http://www.w3.org/2000/01/rdf-schema#label> "Outcome" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RiskName
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RiskName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RiskName> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Risk> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RiskName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RiskName> <http://www.w3.org/2000/01/rdf-schema#comment> "Property that indicates Risk Name" .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RiskName> <http://www.w3.org/2000/01/rdf-schema#label> "RiskName" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Scope
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Scope> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Scope> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#CorrectiveAction> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Scope> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Scope> <http://www.w3.org/2000/01/rdf-schema#comment> "Property that indicates Corrective Action's Scope." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Scope> <http://www.w3.org/2000/01/rdf-schema#label> "Scope" .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Classes
+# #
+# #################################################################
+# 
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ActiveDevice
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ActiveDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Device> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of Device that depends on an external energy source such as electricity or battery power to perform its intended function." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Active Device" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ActiveImplant
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ActiveImplant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ActiveImplant> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Device> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ActiveImplant> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of Device representing an implantable medical device that operates using a source of energy other than the human body or gravity, typically for therapeutic or diagnostic purposes." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ActiveImplant> <http://www.w3.org/2000/01/rdf-schema#label> "Active Implant" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ContaminationRisk
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ContaminationRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ContaminationRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Risk> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ContaminationRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of Risk related to the presence or introduction of biological or chemical contaminants through the use or handling of a medical device." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ContaminationRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Contamination Risk" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#CorrectiveAction
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#CorrectiveAction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#CorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid1 .
+_:genid1 <http://www.w3.org/2002/07/owl#onClass> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Incident> .
+_:genid1 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid1 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasIncident> .
+_:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#CorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2 .
+_:genid2 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid2 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid2 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Scope> .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#CorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#comment> "An action taken to eliminate, reduce, or mitigate a risk or non-conformity associated with a medical device, typically triggered by incidents, safety issues, or regulatory requirements, with the purpose of ensuring patient safety and compliance with applicable regulations." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#CorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#label> "Corrective Action" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#CybersecurityRisk
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#CybersecurityRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#CybersecurityRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Risk> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#CybersecurityRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of Risk involving threats, vulnerabilities, or attacks affecting the digital security of a medical device, potentially impacting its integrity, availability, or safety." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#CybersecurityRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Cybersecurity Risk" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Device
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Device> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid3 .
+_:genid3 <http://www.w3.org/2002/07/owl#onClass> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Manufacturer> .
+_:genid3 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid3 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasManufacturer> .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid4 .
+_:genid4 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid4 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid4 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DeviceName> .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Device> <http://www.w3.org/2000/01/rdf-schema#comment> "A medical device or in vitro diagnostic device intended for medical purposes such as diagnosis, prevention, monitoring, treatment, or alleviation of disease, regulated under the European MDR (EU 2017/745) or IVDR (EU 2017/746)." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Device> <http://www.w3.org/2000/01/rdf-schema#label> "Device" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DiagnosticRisk
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DiagnosticRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DiagnosticRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Risk> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DiagnosticRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of Risk associated with incorrect or misleading diagnostic results produced by a medical device, potentially affecting clinical decisions and patient outcomes." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DiagnosticRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Diagnostic Risk" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ImplantableActiveDevice
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ImplantableActiveDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ImplantableActiveDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Device> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ImplantableActiveDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of Device representing an active implantable medical device intended to be introduced into the human body and remain there, relying on an external or internal energy source to perform its function." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ImplantableActiveDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Implantable Active Device" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ImplantableDevice
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ImplantableDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Device> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of Device intended to be partially or totally introduced into the human body and to remain in place after a procedure for a prolonged period." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Implantable Device" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InSituCorrection
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InSituCorrection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InSituCorrection> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#CorrectiveAction> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InSituCorrection> <http://www.w3.org/2000/01/rdf-schema#comment> "A type of CorrectiveAction where a modification, repair, or update is performed directly on a medical device at its location of use without removing it from service, to resolve a safety or performance issue." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InSituCorrection> <http://www.w3.org/2000/01/rdf-schema#label> "In Situ Correction" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InVitroDiagnosticDevice
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InVitroDiagnosticDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InVitroDiagnosticDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Device> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InVitroDiagnosticDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of Device intended for in vitro examination of human body specimens, such as blood or tissue samples, to provide diagnostic, monitoring, or compatibility information." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InVitroDiagnosticDevice> <http://www.w3.org/2000/01/rdf-schema#label> "In Vitro Diagnostic Device" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Incident
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Incident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid5 .
+_:genid5 <http://www.w3.org/2002/07/owl#onClass> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Device> .
+_:genid5 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid5 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasDevice> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid6 .
+_:genid6 <http://www.w3.org/2002/07/owl#onClass> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Risk> .
+_:genid6 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid6 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasRisk> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid7 .
+_:genid7 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid7 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid7 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Outcome> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Incident> <http://www.w3.org/2000/01/rdf-schema#comment> "An event or malfunction associated with a medical device that has led, or could potentially lead, to harm or a serious deterioration in the health or safety of a patient, user, or other person, and that may require investigation or corrective action." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Incident> <http://www.w3.org/2000/01/rdf-schema#label> "Incident" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InfectionRisk
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InfectionRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InfectionRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Risk> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InfectionRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of Risk related to the potential transmission or development of infections due to the use, contamination, or improper handling of a medical device." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InfectionRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Infection Risk" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InjuryRisk
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InjuryRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InjuryRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Risk> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InjuryRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of Risk associated with the possibility of physical harm or injury to a patient, user, or other person resulting from the use or malfunction of a medical device." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InjuryRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Injury Risk" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InterferenceRisk
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InterferenceRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InterferenceRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Risk> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InterferenceRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of Risk involving electromagnetic or functional interference that may affect the safe operation of a medical device or other connected systems." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InterferenceRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Interference Risk" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#MalfunctionRisk
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#MalfunctionRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#MalfunctionRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Risk> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#MalfunctionRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of Risk related to the possibility that a medical device may fail to perform its intended function correctly, leading to reduced performance or potential harm." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#MalfunctionRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Malfunction Risk" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Manufacturer
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Manufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid8 .
+_:genid8 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid8 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid8 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Name> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#comment> "An organization or legal entity responsible for the design, production, packaging, and labeling of a medical device before it is placed on the market under its own name or trademark, in accordance with applicable regulatory requirements under MDR (EU 2017/745) and IVDR (EU 2017/746)." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#label> "Manufacturer" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#MaterialRisk
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#MaterialRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#MaterialRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Risk> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#MaterialRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of Risk associated with the physical or chemical properties of materials used in a medical device that may cause adverse reactions or compromise safety." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#MaterialRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Material Risk" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#NearMissIncident
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#NearMissIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#NearMissIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Incident> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#NearMissIncident> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of Incident representing an event that could have resulted in harm to a patient, user, or other person but did not due to timely intervention, mitigation measures, or chance." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#NearMissIncident> <http://www.w3.org/2000/01/rdf-schema#label> "Near Miss Incident" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RadiationRisk
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RadiationRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RadiationRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Risk> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RadiationRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of Risk related to exposure to harmful levels of radiation emitted or used by a medical device." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RadiationRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Radiation Risk" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Recall
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Recall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Recall> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#CorrectiveAction> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Recall> <http://www.w3.org/2000/01/rdf-schema#comment> "A type of CorrectiveAction involving the withdrawal or removal of a medical device from the market or service due to identified safety risks or regulatory non-compliance." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Recall> <http://www.w3.org/2000/01/rdf-schema#label> "Recall" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Risk
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Risk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Risk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid9 .
+_:genid9 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid9 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid9 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RiskName> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Risk> <http://www.w3.org/2000/01/rdf-schema#comment> "A potential source of harm associated with the use of a medical device, including any condition, event, or characteristic that may lead to injury, illness, incorrect diagnosis, or damage to health of a patient, user, or other person." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Risk> <http://www.w3.org/2000/01/rdf-schema#label> "Risk" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SafetyAlert
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SafetyAlert> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#CorrectiveAction> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#comment> "A type of CorrectiveAction consisting of a communication issued to inform users about a potential safety issue related to a medical device, aiming to mitigate risk through awareness and precautionary measures." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#label> "Safety Alert" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SelfTestDevice
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SelfTestDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SelfTestDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Device> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SelfTestDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of InVitroDiagnosticDevice intended for use by lay persons to perform diagnostic tests on themselves outside of a professional laboratory environment." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SelfTestDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Self Test Device" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SeriousIncident
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SeriousIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Incident> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of Incident involving a medical device event or malfunction that has caused or could have caused serious deterioration in the health or safety of a patient, user, or other person, and typically requires regulatory reporting and further investigation." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#label> "Serious Incident" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SingleUseDevice
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SingleUseDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SingleUseDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Device> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SingleUseDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of Device intended to be used on a single patient during a single procedure and not intended to be reused or reprocessed." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SingleUseDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Single Use Device" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SoftwareRisk
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SoftwareRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SoftwareRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Risk> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SoftwareRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A subclass of Risk associated with failures, bugs, or vulnerabilities in medical device software that may compromise safety or performance." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SoftwareRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Software Risk" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#UserNotice
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#UserNotice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#UserNotice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#CorrectiveAction> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#UserNotice> <http://www.w3.org/2000/01/rdf-schema#comment> "A type of CorrectiveAction consisting of an informational communication provided to users with instructions, updates, or recommendations to ensure the safe and proper use of a medical device." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#UserNotice> <http://www.w3.org/2000/01/rdf-schema#label> "User Notice" .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Individuals
+# #
+# #################################################################
+# 
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DEV-001
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DEV-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DEV-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ImplantableActiveDevice> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DEV-001> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasManufacturer> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#MAN-001> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DEV-001> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DeviceName> "HeartMate 3 LVAD" .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DEV-001> <http://www.w3.org/2000/01/rdf-schema#comment> "Ventricular assist device for end-stage heart failure" .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DEV-001> <http://www.w3.org/2000/01/rdf-schema#label> "Device 001" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DEV-002
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DEV-002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DEV-002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#ActiveImplant> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DEV-002> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasManufacturer> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#MAN-001> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DEV-002> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DeviceName> "Micra AV Transcatheter Pacing System" .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DEV-002> <http://www.w3.org/2000/01/rdf-schema#comment> "Leadless cardiac pacemaker for atrioventricular synchrony" .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DEV-002> <http://www.w3.org/2000/01/rdf-schema#label> "Device 002" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#FSCA-001
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#FSCA-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#FSCA-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SafetyAlert> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#FSCA-001> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasIncident> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#INC-001> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#FSCA-001> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Scope> "All HeartMate 3 LVAD units implanted since 2020" .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#FSCA-001> <http://www.w3.org/2000/01/rdf-schema#comment> "Safety alert issued to all implanting centres regarding anticoagulation protocol update for HeartMate 3 to reduce device thrombosis risk. INR target range revised to 2.0â€“3.0." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#FSCA-001> <http://www.w3.org/2000/01/rdf-schema#label> "Fsca 001" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#FSCA-002
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#FSCA-002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#FSCA-002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Recall> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#FSCA-002> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasIncident> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#INC-002> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#FSCA-002> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Scope> "Micra AV lots manufactured between 2022-09 and 2023-03" .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#FSCA-002> <http://www.w3.org/2000/01/rdf-schema#comment> "Voluntary recall of affected Micra AV lots due to premature battery depletion. Replacement units provided. 97% of affected devices successfully replaced." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#FSCA-002> <http://www.w3.org/2000/01/rdf-schema#label> "Fsca 002" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#INC-001
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#INC-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#INC-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SeriousIncident> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#INC-001> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasDevice> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DEV-001> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#INC-001> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasRisk> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RSK-003> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#INC-001> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Outcome> "Serious patient injury - embolic stroke" .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#INC-001> <http://www.w3.org/2000/01/rdf-schema#comment> "Patient implanted with HeartMate 3 LVAD developed ischemic stroke 6 months post-implant. Device thrombus confirmed by echocardiography." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#INC-001> <http://www.w3.org/2000/01/rdf-schema#label> "Incident 001" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#INC-002
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#INC-002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#INC-002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#SeriousIncident> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#INC-002> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasDevice> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#DEV-002> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#INC-002> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#hasRisk> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RSK-009> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#INC-002> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Outcome> "Device malfunction - premature battery depletion" .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#INC-002> <http://www.w3.org/2000/01/rdf-schema#comment> "Micra AV pacemaker reached elective replacement indicator 14 months earlier than expected longevity specification." .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#INC-002> <http://www.w3.org/2000/01/rdf-schema#label> "Incident 002" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#MAN-001
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#MAN-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#MAN-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Manufacturer> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#MAN-001> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#Name> "Medtronic plc" .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#MAN-001> <http://www.w3.org/2000/01/rdf-schema#comment> "regulatory@medtronic.com" .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#MAN-001> <http://www.w3.org/2000/01/rdf-schema#label> "Manufacturer 001" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RSK-003
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RSK-003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RSK-003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#InjuryRisk> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RSK-003> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RiskName> "Thrombosis - device-related" .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RSK-003> <http://www.w3.org/2000/01/rdf-schema#comment> "Thrombus formation on device surface causing embolic events" .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RSK-003> <http://www.w3.org/2000/01/rdf-schema#label> "Risk 003" .
+# 
+# http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RSK-009
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RSK-009> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RSK-009> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#MalfunctionRisk> .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RSK-009> <http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RiskName> "Battery depletion - premature" .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RSK-009> <http://www.w3.org/2000/01/rdf-schema#comment> "Battery end-of-life earlier than specified, risking therapy interruption" .
+<http://www.semanticweb.org/albert/ontologies/2026/3/medriskontology#RSK-009> <http://www.w3.org/2000/01/rdf-schema#label> "Risk 009" .
+# 
+# Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/
